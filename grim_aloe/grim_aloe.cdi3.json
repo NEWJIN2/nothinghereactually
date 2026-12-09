@@ -1,0 +1,1478 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "ParamGroup3",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "ParamGroup3",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup3",
+			"Name": "口　横幅"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "ParamGroup3",
+			"Name": "口　位置X"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "ParamGroup3",
+			"Name": "口　位置Y"
+		},
+		{
+			"Id": "Param164",
+			"GroupId": "ParamGroup3",
+			"Name": "舌出し透過"
+		},
+		{
+			"Id": "Param161",
+			"GroupId": "ParamGroup3",
+			"Name": "舌変形X"
+		},
+		{
+			"Id": "Param162",
+			"GroupId": "ParamGroup3",
+			"Name": "舌変形Y"
+		},
+		{
+			"Id": "Param163",
+			"GroupId": "ParamGroup3",
+			"Name": "舌変形左右"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "ParamGroup2",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "ParamGroup2",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "Param117",
+			"GroupId": "ParamGroup2",
+			"Name": "▶瞳ハイ　位置"
+		},
+		{
+			"Id": "Param118",
+			"GroupId": "ParamGroup2",
+			"Name": "◁瞳ハイ　位置"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup2",
+			"Name": "目玉サイズ"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "ParamGroup2",
+			"Name": "▶左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "ParamGroup2",
+			"Name": "◁右眉　変形"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup2",
+			"Name": "♥目　ハート"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "ParamGroup2",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamCheek2",
+			"GroupId": "ParamGroup2",
+			"Name": "照れ線"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "ParamGroup",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "ParamGroup",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "ParamGroup",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "Param104",
+			"GroupId": "ParamGroup",
+			"Name": "頭位置X"
+		},
+		{
+			"Id": "Param105",
+			"GroupId": "ParamGroup",
+			"Name": "頭位置Y"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "Param108",
+			"GroupId": "ParamGroup4",
+			"Name": "ソリ・前屈"
+		},
+		{
+			"Id": "Param112",
+			"GroupId": "ParamGroup4",
+			"Name": "キャラ回転"
+		},
+		{
+			"Id": "Param114",
+			"GroupId": "ParamGroup4",
+			"Name": "キャラサイズ"
+		},
+		{
+			"Id": "Param115",
+			"GroupId": "ParamGroup4",
+			"Name": "キャラ移動X"
+		},
+		{
+			"Id": "Param116",
+			"GroupId": "ParamGroup4",
+			"Name": "キャラ移動Y"
+		},
+		{
+			"Id": "Param134",
+			"GroupId": "ParamGroup16",
+			"Name": "PC透過"
+		},
+		{
+			"Id": "Param154",
+			"GroupId": "ParamGroup16",
+			"Name": "手◁PC_X"
+		},
+		{
+			"Id": "Param155",
+			"GroupId": "ParamGroup16",
+			"Name": "手◁PC_Y"
+		},
+		{
+			"Id": "Param152",
+			"GroupId": "ParamGroup16",
+			"Name": "手▶PC_X"
+		},
+		{
+			"Id": "Param153",
+			"GroupId": "ParamGroup16",
+			"Name": "手▶PC_Y"
+		},
+		{
+			"Id": "Param132",
+			"GroupId": "ParamGroup16",
+			"Name": "◁PC_X"
+		},
+		{
+			"Id": "Param133",
+			"GroupId": "ParamGroup16",
+			"Name": "◁PC_Y"
+		},
+		{
+			"Id": "Param130",
+			"GroupId": "ParamGroup16",
+			"Name": "▶PC_X"
+		},
+		{
+			"Id": "Param131",
+			"GroupId": "ParamGroup16",
+			"Name": "▶PC_Y"
+		},
+		{
+			"Id": "Param156",
+			"GroupId": "ParamGroup9",
+			"Name": "▶肩上下"
+		},
+		{
+			"Id": "Param56",
+			"GroupId": "ParamGroup9",
+			"Name": "▶肩"
+		},
+		{
+			"Id": "Param85",
+			"GroupId": "ParamGroup9",
+			"Name": "上腕▶伸縮"
+		},
+		{
+			"Id": "Param54",
+			"GroupId": "ParamGroup9",
+			"Name": "▶ひじ"
+		},
+		{
+			"Id": "Param55",
+			"GroupId": "ParamGroup9",
+			"Name": "前腕▶伸縮"
+		},
+		{
+			"Id": "Param53",
+			"GroupId": "ParamGroup9",
+			"Name": "▶手首"
+		},
+		{
+			"Id": "Param48",
+			"GroupId": "ParamGroup9",
+			"Name": "▶親指"
+		},
+		{
+			"Id": "Param49",
+			"GroupId": "ParamGroup9",
+			"Name": "▶人差し指"
+		},
+		{
+			"Id": "Param50",
+			"GroupId": "ParamGroup9",
+			"Name": "▶中指"
+		},
+		{
+			"Id": "Param51",
+			"GroupId": "ParamGroup9",
+			"Name": "▶薬指"
+		},
+		{
+			"Id": "Param52",
+			"GroupId": "ParamGroup9",
+			"Name": "▶小指"
+		},
+		{
+			"Id": "Param159",
+			"GroupId": "ParamGroup9",
+			"Name": "▶指間隔"
+		},
+		{
+			"Id": "Param106",
+			"GroupId": "ParamGroup9",
+			"Name": "前腕部▶　優先度"
+		},
+		{
+			"Id": "Param157",
+			"GroupId": "ParamGroup10",
+			"Name": "◁肩上下"
+		},
+		{
+			"Id": "Param57",
+			"GroupId": "ParamGroup10",
+			"Name": "◁肩"
+		},
+		{
+			"Id": "Param86",
+			"GroupId": "ParamGroup10",
+			"Name": "上腕◁伸縮"
+		},
+		{
+			"Id": "Param58",
+			"GroupId": "ParamGroup10",
+			"Name": "◁ひじ"
+		},
+		{
+			"Id": "Param59",
+			"GroupId": "ParamGroup10",
+			"Name": "前腕◁伸縮"
+		},
+		{
+			"Id": "Param87",
+			"GroupId": "ParamGroup10",
+			"Name": "◁手首"
+		},
+		{
+			"Id": "Param60",
+			"GroupId": "ParamGroup10",
+			"Name": "◁親指"
+		},
+		{
+			"Id": "Param61",
+			"GroupId": "ParamGroup10",
+			"Name": "◁人差し指"
+		},
+		{
+			"Id": "Param62",
+			"GroupId": "ParamGroup10",
+			"Name": "◁中指"
+		},
+		{
+			"Id": "Param63",
+			"GroupId": "ParamGroup10",
+			"Name": "◁薬指"
+		},
+		{
+			"Id": "Param64",
+			"GroupId": "ParamGroup10",
+			"Name": "◁小指"
+		},
+		{
+			"Id": "Param160",
+			"GroupId": "ParamGroup10",
+			"Name": "◁指間隔"
+		},
+		{
+			"Id": "Param107",
+			"GroupId": "ParamGroup10",
+			"Name": "前腕部◁　優先度"
+		},
+		{
+			"Id": "Param124",
+			"GroupId": "ParamGroup15",
+			"Name": "◁手A"
+		},
+		{
+			"Id": "Param129",
+			"GroupId": "ParamGroup15",
+			"Name": "◁煽りダンス2手A"
+		},
+		{
+			"Id": "Param141",
+			"GroupId": "ParamGroup15",
+			"Name": "◁煽りダンス2手B"
+		},
+		{
+			"Id": "Param142",
+			"GroupId": "ParamGroup15",
+			"Name": "◁踊り手"
+		},
+		{
+			"Id": "Param143",
+			"GroupId": "ParamGroup15",
+			"Name": "◁スカート摘む手"
+		},
+		{
+			"Id": "Param149",
+			"GroupId": "ParamGroup15",
+			"Name": "◁スカート摘む手 親指"
+		},
+		{
+			"Id": "Param165",
+			"GroupId": "ParamGroup15",
+			"Name": "◁水着紐摘む手 親指"
+		},
+		{
+			"Id": "Param125",
+			"GroupId": "ParamGroup15",
+			"Name": "▶手A"
+		},
+		{
+			"Id": "Param144",
+			"GroupId": "ParamGroup15",
+			"Name": "▶煽りダンス2手A"
+		},
+		{
+			"Id": "Param126",
+			"GroupId": "ParamGroup15",
+			"Name": "▶煽りダンス2手B"
+		},
+		{
+			"Id": "Param128",
+			"GroupId": "ParamGroup15",
+			"Name": "▶踊り手"
+		},
+		{
+			"Id": "Param127",
+			"GroupId": "ParamGroup15",
+			"Name": "▶スカート摘む手"
+		},
+		{
+			"Id": "Param150",
+			"GroupId": "ParamGroup15",
+			"Name": "▶スカート摘む手 親指"
+		},
+		{
+			"Id": "Param166",
+			"GroupId": "ParamGroup15",
+			"Name": "▶水着紐摘む手 親指"
+		},
+		{
+			"Id": "Param145",
+			"GroupId": "ParamGroup17",
+			"Name": "スカート広げ"
+		},
+		{
+			"Id": "Param135",
+			"GroupId": "ParamGroup17",
+			"Name": "▶ほどき"
+		},
+		{
+			"Id": "Param136",
+			"GroupId": "ParamGroup17",
+			"Name": "▶たわみ"
+		},
+		{
+			"Id": "Param137",
+			"GroupId": "ParamGroup17",
+			"Name": "▶回転"
+		},
+		{
+			"Id": "Param138",
+			"GroupId": "ParamGroup17",
+			"Name": "◁ほどき"
+		},
+		{
+			"Id": "Param139",
+			"GroupId": "ParamGroup17",
+			"Name": "◁たわみ"
+		},
+		{
+			"Id": "Param140",
+			"GroupId": "ParamGroup17",
+			"Name": "◁回転"
+		},
+		{
+			"Id": "Param70",
+			"GroupId": "ParamGroup11",
+			"Name": "太もも▶"
+		},
+		{
+			"Id": "Param75",
+			"GroupId": "ParamGroup11",
+			"Name": "太もも▶伸縮"
+		},
+		{
+			"Id": "Param69",
+			"GroupId": "ParamGroup11",
+			"Name": "すね▶"
+		},
+		{
+			"Id": "Param68",
+			"GroupId": "ParamGroup11",
+			"Name": "すね▶伸縮"
+		},
+		{
+			"Id": "Param67",
+			"GroupId": "ParamGroup11",
+			"Name": "足首▶"
+		},
+		{
+			"Id": "Param65",
+			"GroupId": "ParamGroup11",
+			"Name": "足▶X"
+		},
+		{
+			"Id": "Param66",
+			"GroupId": "ParamGroup11",
+			"Name": "足▶Y"
+		},
+		{
+			"Id": "Param119",
+			"GroupId": "ParamGroup11",
+			"Name": "脚▶優先度"
+		},
+		{
+			"Id": "Param97",
+			"GroupId": "ParamGroup12",
+			"Name": "太もも◁"
+		},
+		{
+			"Id": "Param98",
+			"GroupId": "ParamGroup12",
+			"Name": "太もも◁伸縮"
+		},
+		{
+			"Id": "Param99",
+			"GroupId": "ParamGroup12",
+			"Name": "すね◁"
+		},
+		{
+			"Id": "Param103",
+			"GroupId": "ParamGroup12",
+			"Name": "すね◁伸縮"
+		},
+		{
+			"Id": "Param100",
+			"GroupId": "ParamGroup12",
+			"Name": "足首◁"
+		},
+		{
+			"Id": "Param101",
+			"GroupId": "ParamGroup12",
+			"Name": "足◁X"
+		},
+		{
+			"Id": "Param102",
+			"GroupId": "ParamGroup12",
+			"Name": "足◁Y"
+		},
+		{
+			"Id": "Param120",
+			"GroupId": "ParamGroup12",
+			"Name": "脚◁優先度"
+		},
+		{
+			"Id": "Param122",
+			"GroupId": "ParamGroup14",
+			"Name": "▶翼　羽ばたき"
+		},
+		{
+			"Id": "Param123",
+			"GroupId": "ParamGroup14",
+			"Name": "◀翼　羽ばたき"
+		},
+		{
+			"Id": "Param113",
+			"GroupId": "ParamGroup14",
+			"Name": "キャラ透過"
+		},
+		{
+			"Id": "Param158",
+			"GroupId": "ParamGroup14",
+			"Name": "目立つとこ透過"
+		},
+		{
+			"Id": "Param93",
+			"GroupId": "ParamGroup14",
+			"Name": "制服"
+		},
+		{
+			"Id": "Param94",
+			"GroupId": "ParamGroup14",
+			"Name": "水着"
+		},
+		{
+			"Id": "Param121",
+			"GroupId": "ParamGroup14",
+			"Name": "淫紋"
+		},
+		{
+			"Id": "Param151",
+			"GroupId": "ParamGroup14",
+			"Name": "位置調整X"
+		},
+		{
+			"Id": "Param167",
+			"GroupId": "ParamGroup14",
+			"Name": "位置調整Y"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroup5",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamAll_X",
+			"GroupId": "ParamGroup5",
+			"Name": "全体移動X"
+		},
+		{
+			"Id": "ParamAll_Y",
+			"GroupId": "ParamGroup5",
+			"Name": "全体移動Y"
+		},
+		{
+			"Id": "Param71",
+			"GroupId": "ParamGroup6",
+			"Name": "胸揺れX"
+		},
+		{
+			"Id": "Param72",
+			"GroupId": "ParamGroup6",
+			"Name": "胸揺れY"
+		},
+		{
+			"Id": "Param73",
+			"GroupId": "ParamGroup6",
+			"Name": "ビキニ胸揺れX"
+		},
+		{
+			"Id": "Param74",
+			"GroupId": "ParamGroup6",
+			"Name": "ビキニ胸揺れY"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup6",
+			"Name": "ハイライト1　揺れ"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup6",
+			"Name": "ハイライト2　揺れ"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup6",
+			"Name": "ハート　揺れ"
+		},
+		{
+			"Id": "Param82",
+			"GroupId": "ParamGroup6",
+			"Name": "しっぽ　揺れX"
+		},
+		{
+			"Id": "Param83",
+			"GroupId": "ParamGroup6",
+			"Name": "しっぽ　揺れY"
+		},
+		{
+			"Id": "Param47",
+			"GroupId": "ParamGroup6",
+			"Name": "しっぽ　揺らぎ"
+		},
+		{
+			"Id": "Param109",
+			"GroupId": "ParamGroup6",
+			"Name": "▶翼　揺れ2"
+		},
+		{
+			"Id": "Param84",
+			"GroupId": "ParamGroup6",
+			"Name": "▶翼　揺れ1"
+		},
+		{
+			"Id": "Param111",
+			"GroupId": "ParamGroup6",
+			"Name": "◀翼　揺れ2"
+		},
+		{
+			"Id": "Param110",
+			"GroupId": "ParamGroup6",
+			"Name": "◀翼　揺れ1"
+		},
+		{
+			"Id": "Param91",
+			"GroupId": "ParamGroup13",
+			"Name": "リボン　揺れ"
+		},
+		{
+			"Id": "Param90",
+			"GroupId": "ParamGroup13",
+			"Name": "リボン　下　揺れX"
+		},
+		{
+			"Id": "Param92",
+			"GroupId": "ParamGroup13",
+			"Name": "リボン　下　揺れY"
+		},
+		{
+			"Id": "Param88",
+			"GroupId": "ParamGroup13",
+			"Name": "制服　レース　揺れX"
+		},
+		{
+			"Id": "Param89",
+			"GroupId": "ParamGroup13",
+			"Name": "制服　レース　揺れY"
+		},
+		{
+			"Id": "Param146",
+			"GroupId": "ParamGroup13",
+			"Name": "制服スカート揺れX"
+		},
+		{
+			"Id": "Param147",
+			"GroupId": "ParamGroup13",
+			"Name": "制服スカート揺れY"
+		},
+		{
+			"Id": "Param148",
+			"GroupId": "ParamGroup13",
+			"Name": "制服スカート波揺れ"
+		},
+		{
+			"Id": "Param80",
+			"GroupId": "ParamGroup13",
+			"Name": "▶紐リボン　全体揺れ"
+		},
+		{
+			"Id": "Param77",
+			"GroupId": "ParamGroup13",
+			"Name": "▶紐リボン　揺れ"
+		},
+		{
+			"Id": "Param76",
+			"GroupId": "ParamGroup13",
+			"Name": "▶紐リボン下　揺れ"
+		},
+		{
+			"Id": "Param81",
+			"GroupId": "ParamGroup13",
+			"Name": "◀紐リボン　全体揺れ"
+		},
+		{
+			"Id": "Param78",
+			"GroupId": "ParamGroup13",
+			"Name": "◀紐リボン　揺れ"
+		},
+		{
+			"Id": "Param79",
+			"GroupId": "ParamGroup13",
+			"Name": "◀紐リボン下　揺れ"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　真ん中揺れ　X"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　真ん中揺れ　Y"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　真ん中揺れ　先"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　出し毛　揺れ"
+		},
+		{
+			"Id": "Param17",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　◀揺れ　X"
+		},
+		{
+			"Id": "Param18",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　◀揺れ　Y"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　◀揺れ　先"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　◀◀揺れ　先"
+		},
+		{
+			"Id": "Param46",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　◀◀　揺れ"
+		},
+		{
+			"Id": "Param19",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　▶揺れ　X"
+		},
+		{
+			"Id": "Param20",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　▶揺れ　Y"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　▶揺れ　先"
+		},
+		{
+			"Id": "Param16",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　▶ ▶揺れ　先"
+		},
+		{
+			"Id": "Param45",
+			"GroupId": "ParamGroup7",
+			"Name": "前髪　▶ ▶ 揺れ"
+		},
+		{
+			"Id": "Param22",
+			"GroupId": "ParamGroup7",
+			"Name": "▶チャリ毛　揺れ　X"
+		},
+		{
+			"Id": "Param23",
+			"GroupId": "ParamGroup7",
+			"Name": "▶チャリ毛　揺れ　Y"
+		},
+		{
+			"Id": "Param21",
+			"GroupId": "ParamGroup7",
+			"Name": "▶チャリ毛　揺れ　先"
+		},
+		{
+			"Id": "Param43",
+			"GroupId": "ParamGroup7",
+			"Name": "▶チャリ毛　揺れ"
+		},
+		{
+			"Id": "Param24",
+			"GroupId": "ParamGroup7",
+			"Name": "◀チャリ毛　揺れ　X"
+		},
+		{
+			"Id": "Param25",
+			"GroupId": "ParamGroup7",
+			"Name": "◀チャリ毛　揺れ　Y"
+		},
+		{
+			"Id": "Param26",
+			"GroupId": "ParamGroup7",
+			"Name": "◀チャリ毛　揺れ　先"
+		},
+		{
+			"Id": "Param44",
+			"GroupId": "ParamGroup7",
+			"Name": "◀チャリ毛　揺れ"
+		},
+		{
+			"Id": "Param33",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ　揺れX"
+		},
+		{
+			"Id": "Param34",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ　揺れY"
+		},
+		{
+			"Id": "Param95",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ　揺らぎ"
+		},
+		{
+			"Id": "Param30",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ1　揺れ　先"
+		},
+		{
+			"Id": "Param27",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ1　揺れ　毛先"
+		},
+		{
+			"Id": "Param31",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ2　揺れ　先"
+		},
+		{
+			"Id": "Param28",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ2　揺れ　毛先"
+		},
+		{
+			"Id": "Param32",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ3　揺れ　先"
+		},
+		{
+			"Id": "Param29",
+			"GroupId": "ParamGroup8",
+			"Name": "▶ツインテ3　揺れ　毛先"
+		},
+		{
+			"Id": "Param42",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ　揺れX"
+		},
+		{
+			"Id": "Param35",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ　揺れY"
+		},
+		{
+			"Id": "Param96",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ　揺らぎ"
+		},
+		{
+			"Id": "Param36",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ1　揺れ　先"
+		},
+		{
+			"Id": "Param37",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ1　揺れ　毛先"
+		},
+		{
+			"Id": "Param38",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ2　揺れ　先"
+		},
+		{
+			"Id": "Param39",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ2　揺れ　毛先"
+		},
+		{
+			"Id": "Param40",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ3　揺れ　先"
+		},
+		{
+			"Id": "Param41",
+			"GroupId": "ParamGroup8",
+			"Name": "◀ツインテ3　揺れ　毛先"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup3",
+			"GroupId": "",
+			"Name": "口"
+		},
+		{
+			"Id": "ParamGroup2",
+			"GroupId": "",
+			"Name": "表情"
+		},
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "頭"
+		},
+		{
+			"Id": "ParamGroup4",
+			"GroupId": "",
+			"Name": "体"
+		},
+		{
+			"Id": "ParamGroup16",
+			"GroupId": "",
+			"Name": "PC用"
+		},
+		{
+			"Id": "ParamGroup9",
+			"GroupId": "",
+			"Name": "▶腕部"
+		},
+		{
+			"Id": "ParamGroup10",
+			"GroupId": "",
+			"Name": "◁腕部"
+		},
+		{
+			"Id": "ParamGroup15",
+			"GroupId": "",
+			"Name": "手制御"
+		},
+		{
+			"Id": "ParamGroup17",
+			"GroupId": "",
+			"Name": "スカート広げ"
+		},
+		{
+			"Id": "ParamGroup11",
+			"GroupId": "",
+			"Name": "▶脚部"
+		},
+		{
+			"Id": "ParamGroup12",
+			"GroupId": "",
+			"Name": "◁脚部"
+		},
+		{
+			"Id": "ParamGroup14",
+			"GroupId": "",
+			"Name": "全体制御"
+		},
+		{
+			"Id": "ParamGroup5",
+			"GroupId": "",
+			"Name": "弄らないもの"
+		},
+		{
+			"Id": "ParamGroup6",
+			"GroupId": "",
+			"Name": "揺れもの"
+		},
+		{
+			"Id": "ParamGroup13",
+			"GroupId": "",
+			"Name": "服揺れもの"
+		},
+		{
+			"Id": "ParamGroup7",
+			"GroupId": "",
+			"Name": "前髪揺れ"
+		},
+		{
+			"Id": "ParamGroup8",
+			"GroupId": "",
+			"Name": "ツインテ揺れ"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part54",
+			"Name": "★追加パーツ"
+		},
+		{
+			"Id": "Part82",
+			"Name": "グリムアロエ_illust.psd（対応無し）"
+		},
+		{
+			"Id": "Part2",
+			"Name": "※プレビュー"
+		},
+		{
+			"Id": "Part23",
+			"Name": "★顔制御"
+		},
+		{
+			"Id": "Part",
+			"Name": "グリムアロエ"
+		},
+		{
+			"Id": "PartSketch0",
+			"Name": "[ 下絵 ]"
+		},
+		{
+			"Id": "Part75",
+			"Name": "手◁PC用土台"
+		},
+		{
+			"Id": "Part74",
+			"Name": "手▶PC用土台"
+		},
+		{
+			"Id": "Part63",
+			"Name": "◁PC用土台"
+		},
+		{
+			"Id": "Part62",
+			"Name": "◁PC用土台"
+		},
+		{
+			"Id": "Part56",
+			"Name": "煽りダンス２手"
+		},
+		{
+			"Id": "Part47",
+			"Name": "全体制御"
+		},
+		{
+			"Id": "Part3",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part14",
+			"Name": "体"
+		},
+		{
+			"Id": "Part33",
+			"Name": "◀ツインテ"
+		},
+		{
+			"Id": "Part22",
+			"Name": "▶ツインテ"
+		},
+		{
+			"Id": "Part40",
+			"Name": "前髪透過"
+		},
+		{
+			"Id": "Part4",
+			"Name": "前髪"
+		},
+		{
+			"Id": "Part32",
+			"Name": "◀ツノ"
+		},
+		{
+			"Id": "Part5",
+			"Name": "▶ツノ"
+		},
+		{
+			"Id": "Part6",
+			"Name": "顔パーツ"
+		},
+		{
+			"Id": "Part13",
+			"Name": "顔"
+		},
+		{
+			"Id": "Part29",
+			"Name": "◀チャリ毛　XY"
+		},
+		{
+			"Id": "Part28",
+			"Name": "▶チャリ毛　XY"
+		},
+		{
+			"Id": "Part15",
+			"Name": "体"
+		},
+		{
+			"Id": "Part73",
+			"Name": "制服スカート裏"
+		},
+		{
+			"Id": "Part24",
+			"Name": "◁目"
+		},
+		{
+			"Id": "Part7",
+			"Name": "▶目"
+		},
+		{
+			"Id": "Part34",
+			"Name": "前髪　シャドウ"
+		},
+		{
+			"Id": "Part10",
+			"Name": "口"
+		},
+		{
+			"Id": "Part17",
+			"Name": "体　制服"
+		},
+		{
+			"Id": "Part72",
+			"Name": "パーツ77"
+		},
+		{
+			"Id": "Part37",
+			"Name": "◁手"
+		},
+		{
+			"Id": "Part16",
+			"Name": "▶手"
+		},
+		{
+			"Id": "Part41",
+			"Name": "前腕部▶"
+		},
+		{
+			"Id": "Part44",
+			"Name": "前腕部◁"
+		},
+		{
+			"Id": "Part68",
+			"Name": "制服 袖裏_伸縮"
+		},
+		{
+			"Id": "Part19",
+			"Name": "体　水着"
+		},
+		{
+			"Id": "Part26",
+			"Name": "◁まつ毛"
+		},
+		{
+			"Id": "Part25",
+			"Name": "◁瞳"
+		},
+		{
+			"Id": "Part8",
+			"Name": "▶まつ毛"
+		},
+		{
+			"Id": "Part9",
+			"Name": "▶瞳"
+		},
+		{
+			"Id": "Part64",
+			"Name": "舌出し"
+		},
+		{
+			"Id": "Part11",
+			"Name": "閉じ口"
+		},
+		{
+			"Id": "Part12",
+			"Name": "開け口"
+		},
+		{
+			"Id": "Part18",
+			"Name": "リボン"
+		},
+		{
+			"Id": "Part52",
+			"Name": "制服　えり"
+		},
+		{
+			"Id": "Part45",
+			"Name": "制服　前腕部◁"
+		},
+		{
+			"Id": "Part46",
+			"Name": "制服　前腕部▶"
+		},
+		{
+			"Id": "Part81",
+			"Name": "袖　シャドウ◀摘む手親指"
+		},
+		{
+			"Id": "Part89",
+			"Name": "袖　シャドウ▶摘む手親指"
+		},
+		{
+			"Id": "Part65",
+			"Name": "◁スカート摘む手"
+		},
+		{
+			"Id": "Part66",
+			"Name": "◁踊り手"
+		},
+		{
+			"Id": "Part57",
+			"Name": "◁煽りダンス2手A"
+		},
+		{
+			"Id": "Part67",
+			"Name": "◁煽りダンス2手B"
+		},
+		{
+			"Id": "Part61",
+			"Name": "◁手A"
+		},
+		{
+			"Id": "Part59",
+			"Name": "▶スカート摘む手"
+		},
+		{
+			"Id": "Part55",
+			"Name": "▶踊り手"
+		},
+		{
+			"Id": "Part70",
+			"Name": "▶煽りダンス2手A"
+		},
+		{
+			"Id": "Part58",
+			"Name": "▶煽りダンス2手B"
+		},
+		{
+			"Id": "Part60",
+			"Name": "▶手A"
+		},
+		{
+			"Id": "Part71",
+			"Name": "▶制服 袖裏_伸縮"
+		},
+		{
+			"Id": "Part69",
+			"Name": "◁制服 袖裏_伸縮"
+		},
+		{
+			"Id": "Part31",
+			"Name": "制服　胴体"
+		},
+		{
+			"Id": "Part43",
+			"Name": "制服　脚◁"
+		},
+		{
+			"Id": "Part30",
+			"Name": "制服　脚▶"
+		},
+		{
+			"Id": "Part20",
+			"Name": "水着"
+		},
+		{
+			"Id": "Part21",
+			"Name": "淫紋"
+		},
+		{
+			"Id": "Part38",
+			"Name": "脚▶"
+		},
+		{
+			"Id": "Part39",
+			"Name": "脚◀"
+		},
+		{
+			"Id": "Part53",
+			"Name": "胴体"
+		},
+		{
+			"Id": "Part42",
+			"Name": "制服　腕◁"
+		},
+		{
+			"Id": "Part27",
+			"Name": "制服　腕▶"
+		},
+		{
+			"Id": "Part36",
+			"Name": "腕▶"
+		},
+		{
+			"Id": "Part35",
+			"Name": "腕◁"
+		},
+		{
+			"Id": "Part76",
+			"Name": "袖　シャドウ◀A"
+		},
+		{
+			"Id": "Part77",
+			"Name": "袖　シャドウ◀煽りダンスA"
+		},
+		{
+			"Id": "Part78",
+			"Name": "袖　シャドウ◀煽りダンスB"
+		},
+		{
+			"Id": "Part79",
+			"Name": "袖　シャドウ◀踊り手"
+		},
+		{
+			"Id": "Part80",
+			"Name": "袖　シャドウ◀摘む手"
+		},
+		{
+			"Id": "Part84",
+			"Name": "袖　シャドウ"
+		},
+		{
+			"Id": "Part92",
+			"Name": "◁紐リボン：解"
+		},
+		{
+			"Id": "Part91",
+			"Name": "▶紐リボン：解"
+		},
+		{
+			"Id": "Part51",
+			"Name": "太もも▶"
+		},
+		{
+			"Id": "Part50",
+			"Name": "下腿▶"
+		},
+		{
+			"Id": "Part48",
+			"Name": "太もも◀"
+		},
+		{
+			"Id": "Part49",
+			"Name": "下腿◀"
+		},
+		{
+			"Id": "Part88",
+			"Name": "袖　シャドウ▶"
+		},
+		{
+			"Id": "Part86",
+			"Name": "袖　シャドウ▶ダンスA"
+		},
+		{
+			"Id": "Part87",
+			"Name": "袖　シャドウ▶ダンスB"
+		},
+		{
+			"Id": "Part85",
+			"Name": "袖　シャドウ▶踊り手"
+		},
+		{
+			"Id": "Part83",
+			"Name": "袖　シャドウ▶摘む手"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"Param7",
+			"Param8"
+		],
+		[
+			"ParamEyeBallX",
+			"ParamEyeBallY"
+		],
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		],
+		[
+			"Param154",
+			"Param155"
+		],
+		[
+			"Param152",
+			"Param153"
+		],
+		[
+			"Param132",
+			"Param133"
+		],
+		[
+			"Param130",
+			"Param131"
+		],
+		[
+			"Param71",
+			"Param72"
+		],
+		[
+			"Param73",
+			"Param74"
+		],
+		[
+			"Param90",
+			"Param92"
+		],
+		[
+			"Param33",
+			"Param34"
+		]
+	]
+}
