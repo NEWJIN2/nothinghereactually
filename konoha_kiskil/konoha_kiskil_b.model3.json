@@ -1,0 +1,82 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "konoha_kiskil.moc3",
+		"Textures": [
+			"konoha_kiskil.4096/texture_00.png",
+			"konoha_kiskil.4096/texture_01.png"
+		],
+		"Physics": "konoha_kiskil.physics3.json",
+		"DisplayInfo": "konoha_kiskil.cdi3.json",
+		"Motions": {
+			"In": [
+				{
+					"File": "konoha_kiskil_m01b_in.motion3.json"
+				}
+			],
+			"Idle": [
+				{
+					"File": "konoha_kiskil_m02b_loop.motion3.json"
+				}
+			],
+			"Ok": [
+				{
+					"File": "konoha_kiskil_m03b_kettei.motion3.json",
+					"FadeInTime": 2.5
+				}
+			],
+			"Out": [
+				{
+					"File": "konoha_kiskil_m04b_out.motion3.json",
+					"FadeInTime": 2.5
+				}
+			],
+			"R_Good": [
+				{
+					"File": "konoha_kiskil_m05b_good.motion3.json"
+				}
+			],
+			"R_Bad": [
+				{
+					"File": "konoha_kiskil_m06b_bad.motion3.json"
+				}
+			],
+			"R_Verygood": [
+				{
+					"File": "konoha_kiskil_m07b_verygood.motion3.json"
+				}
+			],
+			"R_Good_Loop": [
+				{
+					"File": "konoha_kiskil_m05c_good_loop.motion3.json"
+				}
+			],
+			"R_Bad_Loop": [
+				{
+					"File": "konoha_kiskil_m06c_bad_loop.motion3.json"
+				}
+			],
+			"R_Verygood_Loop": [
+				{
+					"File": "konoha_kiskil_m07c_verygood_loop.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		}
+	],
+	"HitAreas": []
+}

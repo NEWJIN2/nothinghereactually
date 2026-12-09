@@ -1,0 +1,55 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "konoha_kiskil.moc3",
+		"Textures": [
+			"konoha_kiskil.4096/texture_00.png",
+			"konoha_kiskil.4096/texture_01.png"
+		],
+		"Physics": "konoha_kiskil.physics3.json",
+		"DisplayInfo": "konoha_kiskil.cdi3.json",
+		"Motions": {
+			"Idle": [
+				{
+					"File": "konoha_kiskil_game_m02a_loop1.motion3.json"
+				}
+			],
+			"In": [
+				{
+					"File": "konoha_kiskil_game_m01a_in.motion3.json"
+				}
+			],
+			"In2": [
+				{
+					"File": "konoha_kiskil_game_m03a_in2.motion3.json"
+				}
+			],
+			"Idle2": [
+				{
+					"File": "konoha_kiskil_game_m04a_loop2.motion3.json"
+				}
+			],
+			"In3": [
+				{
+					"File": "konoha_kiskil_game_m05a_in3.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	],
+	"HitAreas": []
+}
