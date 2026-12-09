@@ -1,0 +1,56 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "pilica_saihate.moc3",
+		"Textures": [
+			"pilica_saihate.4096/texture_00.png",
+			"pilica_saihate.4096/texture_01.png",
+			"pilica_saihate.4096/texture_02.png"
+		],
+		"Physics": "pilica_saihate.physics3.json",
+		"DisplayInfo": "pilica_saihate.cdi3.json",
+		"Motions": {
+			"Idle": [
+				{
+					"File": "pilica_saihate_game_m02a_idle1.motion3.json"
+				}
+			],
+			"In": [
+				{
+					"File": "pilica_saihate_game_m01a_in1.motion3.json"
+				}
+			],
+			"In2": [
+				{
+					"File": "pilica_saihate_game_m03a_in2.motion3.json"
+				}
+			],
+			"Idle2": [
+				{
+					"File": "pilica_saihate_game_m04a_idle2.motion3.json"
+				}
+			],
+			"In3": [
+				{
+					"File": "pilica_saihate_game_m05a_last.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	],
+	"HitAreas": []
+}

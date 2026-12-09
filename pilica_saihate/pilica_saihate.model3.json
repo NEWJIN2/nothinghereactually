@@ -1,0 +1,32 @@
+{
+  "FileReferences": {
+    "DisplayInfo": "pilica_saihate.cdi3.json",
+    "Moc": "pilica_saihate.moc3",
+    "Motions": {
+      "": [
+        {
+          "File": "motions/pilica_saihate_game_m01a_in1.motion3.json"
+        },
+        {
+          "File": "motions/pilica_saihate_game_m02a_idle1.motion3.json"
+        },
+        {
+          "File": "motions/pilica_saihate_game_m03a_in2.motion3.json"
+        },
+        {
+          "File": "motions/pilica_saihate_game_m04a_idle2.motion3.json"
+        },
+        {
+          "File": "motions/pilica_saihate_game_m05a_last.motion3.json"
+        }
+      ]
+    },
+    "Physics": "pilica_saihate.physics3.json",
+    "Textures": [
+      "pilica_saihate.4096/texture_00.png",
+      "pilica_saihate.4096/texture_01.png",
+      "pilica_saihate.4096/texture_02.png"
+    ]
+  },
+  "Version": 3
+}
