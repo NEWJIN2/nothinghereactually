@@ -1,0 +1,972 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param327",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目開閉◀"
+		},
+		{
+			"Id": "Param330",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目開閉▷"
+		},
+		{
+			"Id": "Param328",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目X◀"
+		},
+		{
+			"Id": "Param329",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目Y◀"
+		},
+		{
+			"Id": "Param331",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目X▷"
+		},
+		{
+			"Id": "Param332",
+			"GroupId": "ParamGroup17",
+			"Name": "大：目Y▷"
+		},
+		{
+			"Id": "Param333",
+			"GroupId": "ParamGroup22",
+			"Name": "大：頭X"
+		},
+		{
+			"Id": "Param334",
+			"GroupId": "ParamGroup22",
+			"Name": "大：頭Y"
+		},
+		{
+			"Id": "Param335",
+			"GroupId": "ParamGroup22",
+			"Name": "大：頭Z"
+		},
+		{
+			"Id": "Param339",
+			"GroupId": "ParamGroup22",
+			"Name": "大：頭位置X"
+		},
+		{
+			"Id": "Param340",
+			"GroupId": "ParamGroup22",
+			"Name": "大：頭位置Y"
+		},
+		{
+			"Id": "Param341",
+			"GroupId": "ParamGroup26",
+			"Name": "大：体X"
+		},
+		{
+			"Id": "Param342",
+			"GroupId": "ParamGroup26",
+			"Name": "大：体Y"
+		},
+		{
+			"Id": "Param343",
+			"GroupId": "ParamGroup26",
+			"Name": "大：体 ひねり_上半身"
+		},
+		{
+			"Id": "Param352",
+			"GroupId": "ParamGroup26",
+			"Name": "大：体 ひねり_下半身"
+		},
+		{
+			"Id": "Param358",
+			"GroupId": "ParamGroup26",
+			"Name": "大：回転"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup26",
+			"Name": "大：ジャンプ"
+		},
+		{
+			"Id": "Param348",
+			"GroupId": "ParamGroup28",
+			"Name": "大：前足 左右◀"
+		},
+		{
+			"Id": "Param347",
+			"GroupId": "ParamGroup28",
+			"Name": "大：前足 前後◀"
+		},
+		{
+			"Id": "Param353",
+			"GroupId": "ParamGroup28",
+			"Name": "大：前足 左右▷"
+		},
+		{
+			"Id": "Param354",
+			"GroupId": "ParamGroup28",
+			"Name": "大：前足 前後▷"
+		},
+		{
+			"Id": "Param349",
+			"GroupId": "ParamGroup29",
+			"Name": "大：後ろ足 左右◀"
+		},
+		{
+			"Id": "Param350",
+			"GroupId": "ParamGroup29",
+			"Name": "大：後ろ足 前後◀"
+		},
+		{
+			"Id": "Param355",
+			"GroupId": "ParamGroup29",
+			"Name": "大：後ろ足 左右▷"
+		},
+		{
+			"Id": "Param356",
+			"GroupId": "ParamGroup29",
+			"Name": "大：後ろ足 前後▷"
+		},
+		{
+			"Id": "Param411",
+			"GroupId": "ParamGroup36",
+			"Name": "小：口【◀】"
+		},
+		{
+			"Id": "Param412",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目開閉◀【◀】"
+		},
+		{
+			"Id": "Param413",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目開閉▷【◀】"
+		},
+		{
+			"Id": "Param414",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目X◀【◀】"
+		},
+		{
+			"Id": "Param415",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目Y◀【◀】"
+		},
+		{
+			"Id": "Param416",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目X▷【◀】"
+		},
+		{
+			"Id": "Param417",
+			"GroupId": "ParamGroup36",
+			"Name": "小：目Y▷【◀】"
+		},
+		{
+			"Id": "Param370",
+			"GroupId": "ParamGroup38",
+			"Name": "小：頭X【◀】"
+		},
+		{
+			"Id": "Param371",
+			"GroupId": "ParamGroup38",
+			"Name": "小：頭Y【◀】"
+		},
+		{
+			"Id": "Param390",
+			"GroupId": "ParamGroup38",
+			"Name": "小：頭Z【◀】"
+		},
+		{
+			"Id": "Param393",
+			"GroupId": "ParamGroup38",
+			"Name": "角【◀】"
+		},
+		{
+			"Id": "Param418",
+			"GroupId": "ParamGroup38",
+			"Name": "▶兎 小：絆創膏頭【◀】"
+		},
+		{
+			"Id": "Param419",
+			"GroupId": "ParamGroup38",
+			"Name": "▶兎 小：絆創膏身体【◀】"
+		},
+		{
+			"Id": "Param394",
+			"GroupId": "ParamGroup39",
+			"Name": "小：体X【◀】"
+		},
+		{
+			"Id": "Param395",
+			"GroupId": "ParamGroup39",
+			"Name": "小：体Y【◀】"
+		},
+		{
+			"Id": "Param420",
+			"GroupId": "ParamGroup39",
+			"Name": "小：時計角度【◀】"
+		},
+		{
+			"Id": "Param396",
+			"GroupId": "ParamGroup39",
+			"Name": "小：回転【◀】"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup39",
+			"Name": "小：ジャンプ【◀】"
+		},
+		{
+			"Id": "Param423",
+			"GroupId": "ParamGroup40",
+			"Name": "小：前足 左右◀【◀】"
+		},
+		{
+			"Id": "Param424",
+			"GroupId": "ParamGroup40",
+			"Name": "小：前足 前後◀【◀】"
+		},
+		{
+			"Id": "Param425",
+			"GroupId": "ParamGroup40",
+			"Name": "小：前足 左右▷【◀】"
+		},
+		{
+			"Id": "Param426",
+			"GroupId": "ParamGroup40",
+			"Name": "小：前足 前後▷【◀】"
+		},
+		{
+			"Id": "Param427",
+			"GroupId": "ParamGroup41",
+			"Name": "小：後ろ足 左右◀【◀】"
+		},
+		{
+			"Id": "Param428",
+			"GroupId": "ParamGroup41",
+			"Name": "小：後ろ足 前後◀【◀】"
+		},
+		{
+			"Id": "Param429",
+			"GroupId": "ParamGroup41",
+			"Name": "小：後ろ足 左右▷【◀】"
+		},
+		{
+			"Id": "Param430",
+			"GroupId": "ParamGroup41",
+			"Name": "小：後ろ足 前後▷【◀】"
+		},
+		{
+			"Id": "Param406",
+			"GroupId": "ParamGroup37",
+			"Name": "小：口"
+		},
+		{
+			"Id": "Param398",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目開閉◀"
+		},
+		{
+			"Id": "Param399",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目開閉▷"
+		},
+		{
+			"Id": "Param400",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目X◀"
+		},
+		{
+			"Id": "Param401",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目Y◀"
+		},
+		{
+			"Id": "Param402",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目X▷"
+		},
+		{
+			"Id": "Param403",
+			"GroupId": "ParamGroup37",
+			"Name": "小：目Y▷"
+		},
+		{
+			"Id": "Param363",
+			"GroupId": "ParamGroup31",
+			"Name": "小：頭X"
+		},
+		{
+			"Id": "Param364",
+			"GroupId": "ParamGroup31",
+			"Name": "小：頭Y"
+		},
+		{
+			"Id": "Param365",
+			"GroupId": "ParamGroup31",
+			"Name": "小：頭Z"
+		},
+		{
+			"Id": "Param215",
+			"GroupId": "ParamGroup31",
+			"Name": "角"
+		},
+		{
+			"Id": "Param404",
+			"GroupId": "ParamGroup31",
+			"Name": "▶兎 小：絆創膏頭"
+		},
+		{
+			"Id": "Param405",
+			"GroupId": "ParamGroup31",
+			"Name": "▶兎 小：絆創膏身体"
+		},
+		{
+			"Id": "Param368",
+			"GroupId": "ParamGroup32",
+			"Name": "小：体X"
+		},
+		{
+			"Id": "Param369",
+			"GroupId": "ParamGroup32",
+			"Name": "小：体Y"
+		},
+		{
+			"Id": "Param409",
+			"GroupId": "ParamGroup32",
+			"Name": "小：時計角度"
+		},
+		{
+			"Id": "Param372",
+			"GroupId": "ParamGroup32",
+			"Name": "小：回転"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup32",
+			"Name": "小：ジャンプ"
+		},
+		{
+			"Id": "Param376",
+			"GroupId": "ParamGroup33",
+			"Name": "小：前足 左右◀"
+		},
+		{
+			"Id": "Param377",
+			"GroupId": "ParamGroup33",
+			"Name": "小：前足 前後◀"
+		},
+		{
+			"Id": "Param378",
+			"GroupId": "ParamGroup33",
+			"Name": "小：前足 左右▷"
+		},
+		{
+			"Id": "Param379",
+			"GroupId": "ParamGroup33",
+			"Name": "小：前足 前後▷"
+		},
+		{
+			"Id": "Param380",
+			"GroupId": "ParamGroup34",
+			"Name": "小：後ろ足 左右◀"
+		},
+		{
+			"Id": "Param381",
+			"GroupId": "ParamGroup34",
+			"Name": "小：後ろ足 前後◀"
+		},
+		{
+			"Id": "Param382",
+			"GroupId": "ParamGroup34",
+			"Name": "小：後ろ足 左右▷"
+		},
+		{
+			"Id": "Param383",
+			"GroupId": "ParamGroup34",
+			"Name": "小：後ろ足 前後▷"
+		},
+		{
+			"Id": "Param155",
+			"GroupId": "ParamGroup25",
+			"Name": "PC用四角"
+		},
+		{
+			"Id": "Param314",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC前足◀X"
+		},
+		{
+			"Id": "Param315",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC前足◀Y"
+		},
+		{
+			"Id": "Param316",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC前足▷X"
+		},
+		{
+			"Id": "Param317",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC前足▷Y"
+		},
+		{
+			"Id": "Param310",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC後ろ足◀X"
+		},
+		{
+			"Id": "Param312",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC後ろ足◀Y"
+		},
+		{
+			"Id": "Param311",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC後ろ足▷X"
+		},
+		{
+			"Id": "Param313",
+			"GroupId": "ParamGroup25",
+			"Name": "大：PC後ろ足▷Y"
+		},
+		{
+			"Id": "Param397",
+			"GroupId": "ParamGroup",
+			"Name": "小：位置X【◀】"
+		},
+		{
+			"Id": "Param421",
+			"GroupId": "ParamGroup",
+			"Name": "小：位置Y【◀】"
+		},
+		{
+			"Id": "Param422",
+			"GroupId": "ParamGroup",
+			"Name": "小：サイズ【◀】"
+		},
+		{
+			"Id": "Param373",
+			"GroupId": "ParamGroup",
+			"Name": "小：位置X"
+		},
+		{
+			"Id": "Param374",
+			"GroupId": "ParamGroup",
+			"Name": "小：位置Y"
+		},
+		{
+			"Id": "Param375",
+			"GroupId": "ParamGroup",
+			"Name": "小：サイズ"
+		},
+		{
+			"Id": "Param359",
+			"GroupId": "ParamGroup",
+			"Name": "大：位置X"
+		},
+		{
+			"Id": "Param360",
+			"GroupId": "ParamGroup",
+			"Name": "大：位置Y"
+		},
+		{
+			"Id": "Param362",
+			"GroupId": "ParamGroup",
+			"Name": "大：サイズ"
+		},
+		{
+			"Id": "Param361",
+			"GroupId": "ParamGroup30",
+			"Name": "大：透過"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup30",
+			"Name": "ホワイト：大"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup30",
+			"Name": "ホワイト：小▷"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup30",
+			"Name": "ホワイト：小◀"
+		},
+		{
+			"Id": "Param410",
+			"GroupId": "ParamGroup30",
+			"Name": "小▷：透過"
+		},
+		{
+			"Id": "Param439",
+			"GroupId": "ParamGroup30",
+			"Name": "小◀：透過"
+		},
+		{
+			"Id": "Param307",
+			"GroupId": "ParamGroup18",
+			"Name": "市場版サイズ"
+		},
+		{
+			"Id": "Param308",
+			"GroupId": "ParamGroup18",
+			"Name": "市場版位置X"
+		},
+		{
+			"Id": "Param309",
+			"GroupId": "ParamGroup18",
+			"Name": "市場版位置Y"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroup8",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param351",
+			"GroupId": "ParamGroup8",
+			"Name": "調整"
+		},
+		{
+			"Id": "ParamAll_X",
+			"GroupId": "ParamGroup8",
+			"Name": "全体移動X"
+		},
+		{
+			"Id": "ParamAll_Y",
+			"GroupId": "ParamGroup8",
+			"Name": "全体移動Y"
+		},
+		{
+			"Id": "Param431",
+			"GroupId": "ParamGroup42",
+			"Name": "小：耳◀X【◀】"
+		},
+		{
+			"Id": "Param432",
+			"GroupId": "ParamGroup42",
+			"Name": "小：耳◀Y【◀】"
+		},
+		{
+			"Id": "Param433",
+			"GroupId": "ParamGroup42",
+			"Name": "小：耳▷X【◀】"
+		},
+		{
+			"Id": "Param434",
+			"GroupId": "ParamGroup42",
+			"Name": "小：耳▷Y【◀】"
+		},
+		{
+			"Id": "Param435",
+			"GroupId": "ParamGroup42",
+			"Name": "小：時計X【◀】"
+		},
+		{
+			"Id": "Param436",
+			"GroupId": "ParamGroup42",
+			"Name": "小：時計Y【◀】"
+		},
+		{
+			"Id": "Param437",
+			"GroupId": "ParamGroup42",
+			"Name": "小：時計Z【◀】"
+		},
+		{
+			"Id": "Param438",
+			"GroupId": "ParamGroup42",
+			"Name": "小：しっぽ【◀】"
+		},
+		{
+			"Id": "Param384",
+			"GroupId": "ParamGroup35",
+			"Name": "小：耳◀X"
+		},
+		{
+			"Id": "Param407",
+			"GroupId": "ParamGroup35",
+			"Name": "小：耳◀Y"
+		},
+		{
+			"Id": "Param385",
+			"GroupId": "ParamGroup35",
+			"Name": "小：耳▷X"
+		},
+		{
+			"Id": "Param408",
+			"GroupId": "ParamGroup35",
+			"Name": "小：耳▷Y"
+		},
+		{
+			"Id": "Param386",
+			"GroupId": "ParamGroup35",
+			"Name": "小：時計X"
+		},
+		{
+			"Id": "Param387",
+			"GroupId": "ParamGroup35",
+			"Name": "小：時計Y"
+		},
+		{
+			"Id": "Param388",
+			"GroupId": "ParamGroup35",
+			"Name": "小：時計Z"
+		},
+		{
+			"Id": "Param389",
+			"GroupId": "ParamGroup35",
+			"Name": "小：しっぽ"
+		},
+		{
+			"Id": "Param338",
+			"GroupId": "ParamGroup27",
+			"Name": "耳◀"
+		},
+		{
+			"Id": "Param337",
+			"GroupId": "ParamGroup27",
+			"Name": "耳▷"
+		},
+		{
+			"Id": "Param344",
+			"GroupId": "ParamGroup27",
+			"Name": "時計X"
+		},
+		{
+			"Id": "Param345",
+			"GroupId": "ParamGroup27",
+			"Name": "時計Y"
+		},
+		{
+			"Id": "Param346",
+			"GroupId": "ParamGroup27",
+			"Name": "時計Z"
+		},
+		{
+			"Id": "Param357",
+			"GroupId": "ParamGroup27",
+			"Name": "しっぽ"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup17",
+			"GroupId": "",
+			"Name": "大：目"
+		},
+		{
+			"Id": "ParamGroup22",
+			"GroupId": "",
+			"Name": "大：頭"
+		},
+		{
+			"Id": "ParamGroup26",
+			"GroupId": "",
+			"Name": "大：身体"
+		},
+		{
+			"Id": "ParamGroup28",
+			"GroupId": "",
+			"Name": "大：前足"
+		},
+		{
+			"Id": "ParamGroup29",
+			"GroupId": "",
+			"Name": "大：後ろ足"
+		},
+		{
+			"Id": "ParamGroup36",
+			"GroupId": "",
+			"Name": "小：目【◀】"
+		},
+		{
+			"Id": "ParamGroup38",
+			"GroupId": "",
+			"Name": "小：頭【◀】"
+		},
+		{
+			"Id": "ParamGroup39",
+			"GroupId": "",
+			"Name": "小：身体【◀】"
+		},
+		{
+			"Id": "ParamGroup40",
+			"GroupId": "",
+			"Name": "小：前足【◀】"
+		},
+		{
+			"Id": "ParamGroup41",
+			"GroupId": "",
+			"Name": "小：後ろ足【◀】"
+		},
+		{
+			"Id": "ParamGroup37",
+			"GroupId": "",
+			"Name": "小：目"
+		},
+		{
+			"Id": "ParamGroup31",
+			"GroupId": "",
+			"Name": "小：頭"
+		},
+		{
+			"Id": "ParamGroup32",
+			"GroupId": "",
+			"Name": "小：身体"
+		},
+		{
+			"Id": "ParamGroup33",
+			"GroupId": "",
+			"Name": "小：前足"
+		},
+		{
+			"Id": "ParamGroup34",
+			"GroupId": "",
+			"Name": "小：後ろ足"
+		},
+		{
+			"Id": "ParamGroup25",
+			"GroupId": "",
+			"Name": "大：PC用"
+		},
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "兎の位置"
+		},
+		{
+			"Id": "ParamGroup30",
+			"GroupId": "",
+			"Name": "全体制御"
+		},
+		{
+			"Id": "ParamGroup18",
+			"GroupId": "",
+			"Name": "全体制御2"
+		},
+		{
+			"Id": "ParamGroup8",
+			"GroupId": "",
+			"Name": "弄らないもの"
+		},
+		{
+			"Id": "ParamGroup42",
+			"GroupId": "",
+			"Name": "小：揺れ物"
+		},
+		{
+			"Id": "ParamGroup35",
+			"GroupId": "",
+			"Name": "小：揺れ物"
+		},
+		{
+			"Id": "ParamGroup27",
+			"GroupId": "",
+			"Name": "大：揺れ物"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "サイハテピリカ_うさぎ追加.psd"
+		},
+		{
+			"Id": "Part2",
+			"Name": "兎"
+		},
+		{
+			"Id": "Part208",
+			"Name": "兎 小A【◀】"
+		},
+		{
+			"Id": "Part3",
+			"Name": "兎 小A"
+		},
+		{
+			"Id": "Part10",
+			"Name": "兎 大"
+		},
+		{
+			"Id": "Part209",
+			"Name": "制御【◀】"
+		},
+		{
+			"Id": "Part210",
+			"Name": "▶兎 小：頭【◀】"
+		},
+		{
+			"Id": "Part214",
+			"Name": "▶兎 小：身体【◀】"
+		},
+		{
+			"Id": "Part203",
+			"Name": "制御"
+		},
+		{
+			"Id": "Part4",
+			"Name": "▶兎 小：頭"
+		},
+		{
+			"Id": "Part8",
+			"Name": "▶兎 小：身体"
+		},
+		{
+			"Id": "Part11",
+			"Name": "兎 大　頭"
+		},
+		{
+			"Id": "Part14",
+			"Name": "兎 大　身体"
+		},
+		{
+			"Id": "Part191",
+			"Name": "大：PC"
+		},
+		{
+			"Id": "Part211",
+			"Name": "▶ 小：目◀【◀】"
+		},
+		{
+			"Id": "Part212",
+			"Name": "▶兎 小：目▶【◀】"
+		},
+		{
+			"Id": "Part213",
+			"Name": "兎 小：頭【◀】"
+		},
+		{
+			"Id": "Part215",
+			"Name": "体制御【◀】"
+		},
+		{
+			"Id": "Part216",
+			"Name": "▶兎 小：首輪【◀】"
+		},
+		{
+			"Id": "Part5",
+			"Name": "▶ 小：目◀"
+		},
+		{
+			"Id": "Part6",
+			"Name": "▶兎 小：目▶"
+		},
+		{
+			"Id": "Part7",
+			"Name": "兎 小：頭"
+		},
+		{
+			"Id": "Part206",
+			"Name": "体制御"
+		},
+		{
+			"Id": "Part9",
+			"Name": "▶兎 小：首輪"
+		},
+		{
+			"Id": "Part198",
+			"Name": "顔制御"
+		},
+		{
+			"Id": "Part199",
+			"Name": "01"
+		},
+		{
+			"Id": "Part200",
+			"Name": "01"
+		},
+		{
+			"Id": "Part197",
+			"Name": "兎 大　目▷"
+		},
+		{
+			"Id": "Part12",
+			"Name": "兎 大　目◀"
+		},
+		{
+			"Id": "Part205",
+			"Name": "兎 大　前足▷"
+		},
+		{
+			"Id": "Part201",
+			"Name": "兎 大　前足◀"
+		},
+		{
+			"Id": "Part204",
+			"Name": "兎 大　後ろ足▷"
+		},
+		{
+			"Id": "Part202",
+			"Name": "兎 大　後ろ足◀"
+		},
+		{
+			"Id": "Part196",
+			"Name": "PC手▷"
+		},
+		{
+			"Id": "Part194",
+			"Name": "PC手◀"
+		},
+		{
+			"Id": "Part193",
+			"Name": "PC脚▷"
+		},
+		{
+			"Id": "Part192",
+			"Name": "PC脚◀"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"Param328",
+			"Param329"
+		],
+		[
+			"Param331",
+			"Param332"
+		],
+		[
+			"Param333",
+			"Param334"
+		],
+		[
+			"Param341",
+			"Param342"
+		],
+		[
+			"Param414",
+			"Param415"
+		],
+		[
+			"Param416",
+			"Param417"
+		],
+		[
+			"Param370",
+			"Param371"
+		],
+		[
+			"Param400",
+			"Param401"
+		],
+		[
+			"Param402",
+			"Param403"
+		],
+		[
+			"Param363",
+			"Param364"
+		],
+		[
+			"Param435",
+			"Param436"
+		],
+		[
+			"Param386",
+			"Param387"
+		]
+	]
+}

@@ -1,0 +1,44 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "usagi_saihate.moc3",
+		"Textures": [
+			"usagi_saihate.4096/texture_00.png"
+		],
+		"Physics": "usagi_saihate.physics3.json",
+		"DisplayInfo": "usagi_saihate.cdi3.json",
+		"Motions": {
+			"In2": [
+				{
+					"File": "usagi_saihate_game_m01a_in1.motion3.json",
+					"FadeInTime": 0
+				}
+			],
+			"In3a": [
+				{
+					"File": "usagi_saihate_game_m02a_last.motion3.json",
+					"FadeInTime": 0
+				}
+			],
+			"In3b": [
+				{
+					"File": "usagi_saihate_game_m02b_last.motion3.json",
+					"FadeInTime": 0
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		}
+	],
+	"HitAreas": []
+}
