@@ -1,0 +1,1437 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param32",
+			"GroupId": "ParamGroup16",
+			"Name": "全体位置調整X"
+		},
+		{
+			"Id": "Param33",
+			"GroupId": "ParamGroup16",
+			"Name": "全体位置調整Y"
+		},
+		{
+			"Id": "ParamAll_X2",
+			"GroupId": "ParamGroup3",
+			"Name": "全体移動_X(アニメーション用)"
+		},
+		{
+			"Id": "ParamAll_Y2",
+			"GroupId": "ParamGroup3",
+			"Name": "全体移動_Y(アニメーション用)"
+		},
+		{
+			"Id": "ParamAll_Scale",
+			"GroupId": "ParamGroup3",
+			"Name": "全体移動_スケール"
+		},
+		{
+			"Id": "ParamAlpha",
+			"GroupId": "ParamGroup3",
+			"Name": "不透明度"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "ParamGroup4",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "ParamGroup4",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "ParamGroup4",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　Y"
+		},
+		{
+			"Id": "ParamBodyAngleX2",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　X2"
+		},
+		{
+			"Id": "ParamBodyAngleX3",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　X3"
+		},
+		{
+			"Id": "ParamBodyAngleY2",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　Y2"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　Z"
+		},
+		{
+			"Id": "ParamBodyAngleZ2",
+			"GroupId": "ParamGroup4",
+			"Name": "体の回転　Z2"
+		},
+		{
+			"Id": "ParamGroundLX",
+			"GroupId": "ParamGroup22",
+			"Name": "土台◀　X"
+		},
+		{
+			"Id": "ParamGroundLY",
+			"GroupId": "ParamGroup22",
+			"Name": "土台◀　Y"
+		},
+		{
+			"Id": "ParamGroundRX",
+			"GroupId": "ParamGroup22",
+			"Name": "土台▶　X"
+		},
+		{
+			"Id": "ParamGroundRY",
+			"GroupId": "ParamGroup22",
+			"Name": "土台▶　Y"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "ParamGroup5",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "ParamGroup5",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "ParamGroup5",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "ParamGroup5",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "ParamGroup5",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "ParamGroup5",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "Param22",
+			"GroupId": "ParamGroup5",
+			"Name": "寄り眼"
+		},
+		{
+			"Id": "Param23",
+			"GroupId": "ParamGroup5",
+			"Name": "頬1"
+		},
+		{
+			"Id": "Param31",
+			"GroupId": "ParamGroup5",
+			"Name": "頬2"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "ParamGroup6",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "ParamGroup6",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "ParamGroup6",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "ParamGroup6",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "ParamGroup6",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "ParamGroup6",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "ParamGroup6",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "ParamGroup6",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "ParamGroup7",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "ParamGroup7",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamArmADisplay8",
+			"GroupId": "ParamGroup9",
+			"Name": "[腕A1]　通常　　　　　"
+		},
+		{
+			"Id": "ParamArmADisplay17",
+			"GroupId": "ParamGroup9",
+			"Name": "手A"
+		},
+		{
+			"Id": "ParamArmADisplay18",
+			"GroupId": "ParamGroup9",
+			"Name": "手B"
+		},
+		{
+			"Id": "ParamArmADisplay19",
+			"GroupId": "ParamGroup9",
+			"Name": "手C"
+		},
+		{
+			"Id": "ParamArmADisplay20",
+			"GroupId": "ParamGroup9",
+			"Name": "手D"
+		},
+		{
+			"Id": "ParamArmADisplay12",
+			"GroupId": "ParamGroup9",
+			"Name": "[腕A2]　突き出し　　　"
+		},
+		{
+			"Id": "ParamArmBDisplay6",
+			"GroupId": "ParamGroup9",
+			"Name": "突き出し手A"
+		},
+		{
+			"Id": "ParamArmBDisplay8",
+			"GroupId": "ParamGroup9",
+			"Name": "突き出し手B"
+		},
+		{
+			"Id": "ParamArm16",
+			"GroupId": "ParamGroup9",
+			"Name": "左腕描画順"
+		},
+		{
+			"Id": "ParamArm08",
+			"GroupId": "ParamGroup11",
+			"Name": "左肩上下"
+		},
+		{
+			"Id": "ParamArm09",
+			"GroupId": "ParamGroup11",
+			"Name": "腕1　上腕"
+		},
+		{
+			"Id": "ParamArm10",
+			"GroupId": "ParamGroup11",
+			"Name": "腕2　前腕"
+		},
+		{
+			"Id": "ParamArm11",
+			"GroupId": "ParamGroup11",
+			"Name": "腕3　手首"
+		},
+		{
+			"Id": "ParamArm12",
+			"GroupId": "ParamGroup11",
+			"Name": "腕4　手開閉"
+		},
+		{
+			"Id": "ParamArm13",
+			"GroupId": "ParamGroup11",
+			"Name": "腕1　前腕　前後"
+		},
+		{
+			"Id": "ParamArm17",
+			"GroupId": "ParamGroup11",
+			"Name": "袖L　前腕　前後"
+		},
+		{
+			"Id": "ParamArm24",
+			"GroupId": "ParamGroup11",
+			"Name": "袖L　前腕　内曲げ"
+		},
+		{
+			"Id": "Param28",
+			"GroupId": "ParamGroup11",
+			"Name": "左ひじ　位置調整"
+		},
+		{
+			"Id": "Param30",
+			"GroupId": "ParamGroup11",
+			"Name": "左ひじ　位置調整2"
+		},
+		{
+			"Id": "Param26",
+			"GroupId": "ParamGroup11",
+			"Name": "ジャケット袖L　位置調整X"
+		},
+		{
+			"Id": "Param27",
+			"GroupId": "ParamGroup11",
+			"Name": "ジャケット袖L　位置調整Y"
+		},
+		{
+			"Id": "Param24",
+			"GroupId": "ParamGroup11",
+			"Name": "ジャケットL　袖曲げ用変形"
+		},
+		{
+			"Id": "Param29",
+			"GroupId": "ParamGroup12",
+			"Name": "ジャケットL　突き出し用"
+		},
+		{
+			"Id": "ParamArm18",
+			"GroupId": "ParamGroup12",
+			"Name": "腕1　上腕"
+		},
+		{
+			"Id": "ParamArm19",
+			"GroupId": "ParamGroup12",
+			"Name": "腕2　前腕"
+		},
+		{
+			"Id": "ParamArm20",
+			"GroupId": "ParamGroup12",
+			"Name": "腕3　手首"
+		},
+		{
+			"Id": "ParamArm21",
+			"GroupId": "ParamGroup12",
+			"Name": "腕4　手開閉"
+		},
+		{
+			"Id": "ParamArm22",
+			"GroupId": "ParamGroup12",
+			"Name": "腕1　前腕　前後"
+		},
+		{
+			"Id": "ParamArm23",
+			"GroupId": "ParamGroup12",
+			"Name": "腕2　前腕　前後"
+		},
+		{
+			"Id": "ParamArmADisplay13",
+			"GroupId": "ParamGroup8",
+			"Name": "手A"
+		},
+		{
+			"Id": "ParamArmADisplay14",
+			"GroupId": "ParamGroup8",
+			"Name": "手B"
+		},
+		{
+			"Id": "ParamArmADisplay15",
+			"GroupId": "ParamGroup8",
+			"Name": "手C"
+		},
+		{
+			"Id": "ParamArmADisplay16",
+			"GroupId": "ParamGroup8",
+			"Name": "手D"
+		},
+		{
+			"Id": "ParamArmADisplay21",
+			"GroupId": "ParamGroup8",
+			"Name": "ジャケット前腕A"
+		},
+		{
+			"Id": "ParamArmADisplay22",
+			"GroupId": "ParamGroup8",
+			"Name": "ジャケット前腕B"
+		},
+		{
+			"Id": "ParamArm15",
+			"GroupId": "ParamGroup8",
+			"Name": "右腕描画順"
+		},
+		{
+			"Id": "ParamArm05",
+			"GroupId": "ParamGroup10",
+			"Name": "右肩上下"
+		},
+		{
+			"Id": "ParamArm01",
+			"GroupId": "ParamGroup10",
+			"Name": "腕1　上腕"
+		},
+		{
+			"Id": "ParamArm02",
+			"GroupId": "ParamGroup10",
+			"Name": "腕2　前腕"
+		},
+		{
+			"Id": "ParamArm03",
+			"GroupId": "ParamGroup10",
+			"Name": "腕3　手首"
+		},
+		{
+			"Id": "ParamArm04",
+			"GroupId": "ParamGroup10",
+			"Name": "腕4　手開閉"
+		},
+		{
+			"Id": "ParamArm06",
+			"GroupId": "ParamGroup10",
+			"Name": "腕1　前腕　前後"
+		},
+		{
+			"Id": "Param25",
+			"GroupId": "ParamGroup10",
+			"Name": "ジャケットR　袖曲げ用変形"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup20",
+			"Name": "髪留め　発光"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "ParamGroup20",
+			"Name": "耳パーツ　発光"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "ParamGroup20",
+			"Name": "ジャケット襟　発光"
+		},
+		{
+			"Id": "Param18",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　X"
+		},
+		{
+			"Id": "Param19",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　Y"
+		},
+		{
+			"Id": "Param20",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　Z"
+		},
+		{
+			"Id": "Param17",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　表示"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　エフェクト2　表示"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　回転"
+		},
+		{
+			"Id": "Param16",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　スケール"
+		},
+		{
+			"Id": "Param21",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　角度"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　エフェクト1　表示"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　エフェクト1　回転"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "ParamGroup23",
+			"Name": "ディスク　エフェクト1　スケール"
+		},
+		{
+			"Id": "ParamLegL3",
+			"GroupId": "ParamGroup13",
+			"Name": "左足首　左右"
+		},
+		{
+			"Id": "ParamLegR3",
+			"GroupId": "ParamGroup13",
+			"Name": "右足首　左右"
+		},
+		{
+			"Id": "ParamLegOrder",
+			"GroupId": "ParamGroup13",
+			"Name": "足　描画順"
+		},
+		{
+			"Id": "ParamLegL1",
+			"GroupId": "ParamGroup13",
+			"Name": "左足　左右"
+		},
+		{
+			"Id": "ParamLegL2",
+			"GroupId": "ParamGroup13",
+			"Name": "左膝　前後"
+		},
+		{
+			"Id": "ParamLegL5",
+			"GroupId": "ParamGroup13",
+			"Name": "左膝下　前後"
+		},
+		{
+			"Id": "ParamLegL4",
+			"GroupId": "ParamGroup13",
+			"Name": "左足首　前後"
+		},
+		{
+			"Id": "ParamLegR1",
+			"GroupId": "ParamGroup13",
+			"Name": "右足　左右"
+		},
+		{
+			"Id": "ParamLegR2",
+			"GroupId": "ParamGroup13",
+			"Name": "右足　前後"
+		},
+		{
+			"Id": "ParamLegR5",
+			"GroupId": "ParamGroup13",
+			"Name": "右膝下　前後"
+		},
+		{
+			"Id": "ParamLegR4",
+			"GroupId": "ParamGroup13",
+			"Name": "右足首　前後"
+		},
+		{
+			"Id": "ParamAll_X",
+			"GroupId": "ParamGroup14",
+			"Name": "全体移動_X"
+		},
+		{
+			"Id": "ParamAll_Y",
+			"GroupId": "ParamGroup14",
+			"Name": "全体移動_Y"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroup14",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup14",
+			"Name": "表情見本"
+		},
+		{
+			"Id": "ParamAngleZ2",
+			"GroupId": "ParamGroup",
+			"Name": "角度 Z揺れ"
+		},
+		{
+			"Id": "ParamEyeBallHiL01",
+			"GroupId": "ParamGroup",
+			"Name": "目玉左ハイライト　揺れ1"
+		},
+		{
+			"Id": "ParamEyeBallHiL02",
+			"GroupId": "ParamGroup",
+			"Name": "目玉左ハイライト　揺れ2"
+		},
+		{
+			"Id": "ParamEyeBallHiR01",
+			"GroupId": "ParamGroup",
+			"Name": "目玉右ハイライト　揺れ1"
+		},
+		{
+			"Id": "ParamEyeBallHiR02",
+			"GroupId": "ParamGroup",
+			"Name": "目玉右ハイライト　揺れ2"
+		},
+		{
+			"Id": "ParamHairFront1",
+			"GroupId": "ParamGroup",
+			"Name": "前髪1a"
+		},
+		{
+			"Id": "ParamHairFront2",
+			"GroupId": "ParamGroup",
+			"Name": "前髪1b"
+		},
+		{
+			"Id": "ParamHairFront3",
+			"GroupId": "ParamGroup",
+			"Name": "前髪R1a"
+		},
+		{
+			"Id": "ParamHairFront4",
+			"GroupId": "ParamGroup",
+			"Name": "前髪R1b"
+		},
+		{
+			"Id": "ParamHairFront9",
+			"GroupId": "ParamGroup",
+			"Name": "前髪R2a"
+		},
+		{
+			"Id": "ParamHairFront10",
+			"GroupId": "ParamGroup",
+			"Name": "前髪R2b"
+		},
+		{
+			"Id": "ParamHairFront5",
+			"GroupId": "ParamGroup",
+			"Name": "前髪L1a"
+		},
+		{
+			"Id": "ParamHairFront6",
+			"GroupId": "ParamGroup",
+			"Name": "前髪L1b"
+		},
+		{
+			"Id": "ParamHairFront7",
+			"GroupId": "ParamGroup",
+			"Name": "前髪L2a"
+		},
+		{
+			"Id": "ParamHairFront8",
+			"GroupId": "ParamGroup",
+			"Name": "前髪L2b"
+		},
+		{
+			"Id": "ParamHairFront11",
+			"GroupId": "ParamGroup",
+			"Name": "もみあげRa"
+		},
+		{
+			"Id": "ParamHairFront12",
+			"GroupId": "ParamGroup",
+			"Name": "もみあげRb"
+		},
+		{
+			"Id": "ParamHairFront13",
+			"GroupId": "ParamGroup",
+			"Name": "もみあげLa"
+		},
+		{
+			"Id": "ParamHairFront14",
+			"GroupId": "ParamGroup",
+			"Name": "もみあげLb"
+		},
+		{
+			"Id": "ParamAngleZ3",
+			"GroupId": "ParamGroup21",
+			"Name": "角度 Z揺れ2"
+		},
+		{
+			"Id": "ParamBust2",
+			"GroupId": "ParamGroup21",
+			"Name": "胸揺れX"
+		},
+		{
+			"Id": "ParamBust",
+			"GroupId": "ParamGroup21",
+			"Name": "胸揺れY"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "ParamGroup21",
+			"Name": "水着紐リボンR"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "ParamGroup21",
+			"Name": "水着紐リボンL"
+		},
+		{
+			"Id": "ParamShoeString1",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもR1a"
+		},
+		{
+			"Id": "ParamShoeString2",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもR1b"
+		},
+		{
+			"Id": "ParamShoeString3",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもR2a"
+		},
+		{
+			"Id": "ParamShoeString4",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもR2b"
+		},
+		{
+			"Id": "ParamShoeString9",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもL1a"
+		},
+		{
+			"Id": "ParamShoeString10",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもL1b"
+		},
+		{
+			"Id": "ParamShoeString11",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもL2a"
+		},
+		{
+			"Id": "ParamShoeString12",
+			"GroupId": "ParamGroup21",
+			"Name": "靴ひもL2b"
+		},
+		{
+			"Id": "ParamJacket1",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_R1a"
+		},
+		{
+			"Id": "ParamJacket2",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_R1b"
+		},
+		{
+			"Id": "ParamJacket3",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_L1a"
+		},
+		{
+			"Id": "ParamJacket4",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_L1b"
+		},
+		{
+			"Id": "ParamJacketCollar1",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_R1a"
+		},
+		{
+			"Id": "ParamJacketCollar2",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_R1b"
+		},
+		{
+			"Id": "ParamJacketCollar3",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_L1a"
+		},
+		{
+			"Id": "ParamJacketCollar4",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_L1b"
+		},
+		{
+			"Id": "ParamjacketBeltR1",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトR1a"
+		},
+		{
+			"Id": "ParamjacketBeltR2",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトR1b"
+		},
+		{
+			"Id": "ParamjacketBeltR3",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトR2a"
+		},
+		{
+			"Id": "ParamjacketBeltR4",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトR2b"
+		},
+		{
+			"Id": "ParamjacketBeltR5",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトL1a"
+		},
+		{
+			"Id": "ParamjacketBeltR6",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトL1b"
+		},
+		{
+			"Id": "ParamjacketBeltR7",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトL2a"
+		},
+		{
+			"Id": "ParamjacketBeltR8",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット_ベルトL2b"
+		},
+		{
+			"Id": "ParamjacketBeltR9",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_ベルトLa"
+		},
+		{
+			"Id": "ParamjacketBeltR10",
+			"GroupId": "ParamGroup15",
+			"Name": "ジャケット襟_ベルトLb"
+		},
+		{
+			"Id": "Param_Angle_Rotation4",
+			"GroupId": "ParamGroup17",
+			"Name": "[0]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation5",
+			"GroupId": "ParamGroup17",
+			"Name": "[1]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation6",
+			"GroupId": "ParamGroup17",
+			"Name": "[2]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation7",
+			"GroupId": "ParamGroup17",
+			"Name": "[3]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation8",
+			"GroupId": "ParamGroup17",
+			"Name": "[4]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation9",
+			"GroupId": "ParamGroup17",
+			"Name": "[5]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation10",
+			"GroupId": "ParamGroup17",
+			"Name": "[6]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation13",
+			"GroupId": "ParamGroup17",
+			"Name": "[7]ツインテール◀_揺れ"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup17",
+			"Name": "ツインテール◀ひねりa"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup17",
+			"Name": "ツインテール◀ひねりb"
+		},
+		{
+			"Id": "Param_Angle_Rotation11",
+			"GroupId": "ParamGroup19",
+			"Name": "[0]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation12",
+			"GroupId": "ParamGroup19",
+			"Name": "[1]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation14",
+			"GroupId": "ParamGroup19",
+			"Name": "[2]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation15",
+			"GroupId": "ParamGroup19",
+			"Name": "[3]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation16",
+			"GroupId": "ParamGroup19",
+			"Name": "[4]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation17",
+			"GroupId": "ParamGroup19",
+			"Name": "[5]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation18",
+			"GroupId": "ParamGroup19",
+			"Name": "[6]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param_Angle_Rotation19",
+			"GroupId": "ParamGroup19",
+			"Name": "[7]ツインテール▶_揺れ"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup19",
+			"Name": "ツインテール▶ひねりa"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup19",
+			"Name": "ツインテール▶ひねりb"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup16",
+			"GroupId": "",
+			"Name": "全体位置調整"
+		},
+		{
+			"Id": "ParamGroup3",
+			"GroupId": "",
+			"Name": "全体"
+		},
+		{
+			"Id": "ParamGroup4",
+			"GroupId": "",
+			"Name": "基本パラメータ"
+		},
+		{
+			"Id": "ParamGroup22",
+			"GroupId": "",
+			"Name": "足位置"
+		},
+		{
+			"Id": "ParamGroup5",
+			"GroupId": "",
+			"Name": "目"
+		},
+		{
+			"Id": "ParamGroup6",
+			"GroupId": "",
+			"Name": "眉"
+		},
+		{
+			"Id": "ParamGroup7",
+			"GroupId": "",
+			"Name": "口"
+		},
+		{
+			"Id": "ParamGroup9",
+			"GroupId": "",
+			"Name": "腕L_切り替え"
+		},
+		{
+			"Id": "ParamGroup11",
+			"GroupId": "",
+			"Name": "腕L"
+		},
+		{
+			"Id": "ParamGroup12",
+			"GroupId": "",
+			"Name": "腕L_突き出し"
+		},
+		{
+			"Id": "ParamGroup8",
+			"GroupId": "",
+			"Name": "腕R_切り替え"
+		},
+		{
+			"Id": "ParamGroup10",
+			"GroupId": "",
+			"Name": "腕R"
+		},
+		{
+			"Id": "ParamGroup20",
+			"GroupId": "",
+			"Name": "発光パーツ"
+		},
+		{
+			"Id": "ParamGroup23",
+			"GroupId": "",
+			"Name": "ディスク"
+		},
+		{
+			"Id": "ParamGroup13",
+			"GroupId": "",
+			"Name": "脚"
+		},
+		{
+			"Id": "ParamGroup14",
+			"GroupId": "",
+			"Name": "以下触らない"
+		},
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "頭揺れもの"
+		},
+		{
+			"Id": "ParamGroup21",
+			"GroupId": "",
+			"Name": "体揺れもの"
+		},
+		{
+			"Id": "ParamGroup15",
+			"GroupId": "",
+			"Name": "ジャケット揺れもの"
+		},
+		{
+			"Id": "ParamGroup17",
+			"GroupId": "",
+			"Name": "ツインテール◀_揺れ"
+		},
+		{
+			"Id": "ParamGroup19",
+			"GroupId": "",
+			"Name": "ツインテール▶_揺れ"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part2",
+			"Name": "土台"
+		},
+		{
+			"Id": "Part01Core",
+			"Name": "コアパーツ"
+		},
+		{
+			"Id": "Part73",
+			"Name": "初音ミクLive2D_FIX.psd"
+		},
+		{
+			"Id": "Part5",
+			"Name": "その他パーツ"
+		},
+		{
+			"Id": "Part18",
+			"Name": "ガイド"
+		},
+		{
+			"Id": "Part21",
+			"Name": "コナミミク"
+		},
+		{
+			"Id": "Part13",
+			"Name": "ディスク"
+		},
+		{
+			"Id": "Part14",
+			"Name": "あご下変形用（使用法はいちかモデル参照）"
+		},
+		{
+			"Id": "Part15",
+			"Name": "髪留め　側面"
+		},
+		{
+			"Id": "Part16",
+			"Name": "耳パーツ　側面"
+		},
+		{
+			"Id": "Part17",
+			"Name": "ウーファー側面"
+		},
+		{
+			"Id": "Part19",
+			"Name": "反転ガイド"
+		},
+		{
+			"Id": "Part24",
+			"Name": "目"
+		},
+		{
+			"Id": "Part22",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part36",
+			"Name": "ボディ"
+		},
+		{
+			"Id": "Part70",
+			"Name": "頭　後ろ"
+		},
+		{
+			"Id": "Part20",
+			"Name": "ガイド：手パーツ▶"
+		},
+		{
+			"Id": "Part74",
+			"Name": "目▶"
+		},
+		{
+			"Id": "Part27",
+			"Name": "目◀"
+		},
+		{
+			"Id": "Part23",
+			"Name": "髪"
+		},
+		{
+			"Id": "Part30",
+			"Name": "影：髪"
+		},
+		{
+			"Id": "Part31",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part",
+			"Name": "もみあげ"
+		},
+		{
+			"Id": "Part37",
+			"Name": "突き出し▶"
+		},
+		{
+			"Id": "Part42",
+			"Name": "ジャケット"
+		},
+		{
+			"Id": "Part46",
+			"Name": "影：ジャケット胴"
+		},
+		{
+			"Id": "Part47",
+			"Name": "ニーソベルト"
+		},
+		{
+			"Id": "Part48",
+			"Name": "シャツ"
+		},
+		{
+			"Id": "Part50",
+			"Name": "身体"
+		},
+		{
+			"Id": "Part55",
+			"Name": "ジャケット：腕"
+		},
+		{
+			"Id": "Part72",
+			"Name": "髪留め◀"
+		},
+		{
+			"Id": "Part71",
+			"Name": "髪留め◀"
+		},
+		{
+			"Id": "ArtMesh223_Skinning",
+			"Name": "ツインテール◀(スキニング)"
+		},
+		{
+			"Id": "ArtMesh224_Skinning",
+			"Name": "ツインテール▶(スキニング)"
+		},
+		{
+			"Id": "Part79",
+			"Name": "上まつ毛▶透過"
+		},
+		{
+			"Id": "Part75",
+			"Name": "上まつ毛▶"
+		},
+		{
+			"Id": "Part76",
+			"Name": "瞳ハイライト▶"
+		},
+		{
+			"Id": "Part25",
+			"Name": "目▶　※反転使用"
+		},
+		{
+			"Id": "Part49",
+			"Name": "上まつ毛◀透過"
+		},
+		{
+			"Id": "Part29",
+			"Name": "上まつ毛◀"
+		},
+		{
+			"Id": "Part28",
+			"Name": "瞳ハイライト◀"
+		},
+		{
+			"Id": "Part32",
+			"Name": "顔パーツ"
+		},
+		{
+			"Id": "Part77",
+			"Name": "耳パーツ▶"
+		},
+		{
+			"Id": "Part35",
+			"Name": "耳パーツ◀"
+		},
+		{
+			"Id": "Part38",
+			"Name": "突き出し手B▶"
+		},
+		{
+			"Id": "Part40",
+			"Name": "突き出し手A▶"
+		},
+		{
+			"Id": "Part43",
+			"Name": "ジャケット：襟"
+		},
+		{
+			"Id": "Part44",
+			"Name": "ジャケット　肩ベルト"
+		},
+		{
+			"Id": "Part45",
+			"Name": "ディスクケース"
+		},
+		{
+			"Id": "Part51",
+			"Name": "上半身"
+		},
+		{
+			"Id": "Part52",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part56",
+			"Name": "ジャケット：腕▶"
+		},
+		{
+			"Id": "Part58",
+			"Name": "ジャケット：腕◀"
+		},
+		{
+			"Id": "Part26",
+			"Name": "瞳ハイライト▶"
+		},
+		{
+			"Id": "Part33",
+			"Name": "頬"
+		},
+		{
+			"Id": "Part34",
+			"Name": "口：開き"
+		},
+		{
+			"Id": "Part39",
+			"Name": "突き出し手B▶手パーツ"
+		},
+		{
+			"Id": "Part41",
+			"Name": "突き出し手A▶手パーツ"
+		},
+		{
+			"Id": "Part3",
+			"Name": "足◀"
+		},
+		{
+			"Id": "Part6",
+			"Name": "足▶"
+		},
+		{
+			"Id": "Part57",
+			"Name": "肩ウーファー"
+		},
+		{
+			"Id": "Part78",
+			"Name": "ジャケット：腕▶"
+		},
+		{
+			"Id": "Part59",
+			"Name": "手パーツ◀"
+		},
+		{
+			"Id": "Part53",
+			"Name": "靴◀"
+		},
+		{
+			"Id": "Part54",
+			"Name": "靴▶"
+		},
+		{
+			"Id": "Part90",
+			"Name": "手パーツ▶"
+		},
+		{
+			"Id": "Part60",
+			"Name": "手D"
+		},
+		{
+			"Id": "Part61",
+			"Name": "手C"
+		},
+		{
+			"Id": "Part64",
+			"Name": "手B"
+		},
+		{
+			"Id": "Part67",
+			"Name": "手A"
+		},
+		{
+			"Id": "Part91",
+			"Name": "手D"
+		},
+		{
+			"Id": "Part92",
+			"Name": "手C"
+		},
+		{
+			"Id": "Part95",
+			"Name": "手B"
+		},
+		{
+			"Id": "Part98",
+			"Name": "手A"
+		},
+		{
+			"Id": "Part62",
+			"Name": "手C指◀"
+		},
+		{
+			"Id": "Part63",
+			"Name": "手C指▶　※反転使用"
+		},
+		{
+			"Id": "Part65",
+			"Name": "手B指◀"
+		},
+		{
+			"Id": "Part66",
+			"Name": "手B指▶　※反転使用"
+		},
+		{
+			"Id": "Part68",
+			"Name": "手A指◀"
+		},
+		{
+			"Id": "Part69",
+			"Name": "手A指▶　※反転使用"
+		},
+		{
+			"Id": "Part94",
+			"Name": "手C指▶　※反転使用"
+		},
+		{
+			"Id": "Part97",
+			"Name": "手B指▶　※反転使用"
+		},
+		{
+			"Id": "Part100",
+			"Name": "手A指▶　※反転使用"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		],
+		[
+			"ParamEyeBallX",
+			"ParamEyeBallY"
+		],
+		[
+			"Param18",
+			"Param19"
+		],
+		[
+			"ParamHairFront1",
+			"ParamHairFront2"
+		],
+		[
+			"ParamHairFront3",
+			"ParamHairFront4"
+		],
+		[
+			"ParamHairFront9",
+			"ParamHairFront10"
+		],
+		[
+			"ParamHairFront5",
+			"ParamHairFront6"
+		],
+		[
+			"ParamHairFront7",
+			"ParamHairFront8"
+		],
+		[
+			"ParamHairFront11",
+			"ParamHairFront12"
+		],
+		[
+			"ParamHairFront13",
+			"ParamHairFront14"
+		],
+		[
+			"ParamBust2",
+			"ParamBust"
+		],
+		[
+			"Param8",
+			"Param9"
+		],
+		[
+			"ParamShoeString1",
+			"ParamShoeString2"
+		],
+		[
+			"ParamShoeString3",
+			"ParamShoeString4"
+		],
+		[
+			"ParamShoeString9",
+			"ParamShoeString10"
+		],
+		[
+			"ParamShoeString11",
+			"ParamShoeString12"
+		],
+		[
+			"ParamJacketCollar1",
+			"ParamJacketCollar2"
+		],
+		[
+			"ParamJacketCollar3",
+			"ParamJacketCollar4"
+		],
+		[
+			"ParamjacketBeltR3",
+			"ParamjacketBeltR4"
+		],
+		[
+			"ParamjacketBeltR7",
+			"ParamjacketBeltR8"
+		],
+		[
+			"ParamjacketBeltR9",
+			"ParamjacketBeltR10"
+		]
+	]
+}
